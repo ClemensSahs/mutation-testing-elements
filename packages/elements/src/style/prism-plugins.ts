@@ -1,13 +1,23 @@
 import 'prismjs/components/prism-core';
 import 'prismjs/plugins/line-numbers/prism-line-numbers';
 
-// Order is important here! Scala depends on java, which depends on clike
+// Order is important here! Scala depends on java, which depends on clike. Kotlin and Groovy depend on clike, too.
 import 'prismjs/components/prism-clike';
-import 'prismjs/components/prism-javascript';
-import 'prismjs/components/prism-typescript';
+import 'prismjs/components/prism-c';
+import 'prismjs/components/prism-cpp';
 import 'prismjs/components/prism-csharp';
+import 'prismjs/components/prism-fsharp';
+import 'prismjs/components/prism-go';
+import 'prismjs/components/prism-groovy';
 import 'prismjs/components/prism-java';
+import 'prismjs/components/prism-javascript';
+import 'prismjs/components/prism-kotlin';
+import 'prismjs/components/prism-python';
+import 'prismjs/components/prism-ruby';
+import 'prismjs/components/prism-rust';
 import 'prismjs/components/prism-scala';
+import 'prismjs/components/prism-swift';
+import 'prismjs/components/prism-typescript';
 import 'prismjs/components/prism-gherkin';
 
 // Markup and markup-templating are needed for php

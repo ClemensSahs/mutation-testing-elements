@@ -4,12 +4,22 @@ import { BackgroundColorCalculator } from './BackgroundColorCalculator';
 import { escapeHtml } from './htmlHelpers';
 
 export enum ProgrammingLanguage {
+  c = 'c',
+  cpp = 'cpp',
   csharp = 'cs',
+  fsharp = 'fsharp',
+  go = 'go',
+  groovy = 'groovy',
   java = 'java',
   javascript = 'javascript',
   html = 'html',
+  kotlin = 'kotlin',
   php = 'php',
+  python = 'python',
+  ruby = 'ruby',
+  rust = 'rust',
   scala = 'scala',
+  swift = 'swift',
   typescript = 'typescript',
   vue = 'vue',
   gherkin = 'gherkin',
@@ -29,8 +39,26 @@ export function getExtension(fileName: string): string {
  */
 export function determineLanguage(fileName: string): ProgrammingLanguage | undefined {
   switch (getExtension(fileName)) {
+    case 'c':
+    case 'h':
+      return ProgrammingLanguage.c;
+    case 'cc':
+    case 'cpp':
+    case 'cxx':
+    case 'hpp':
+    case 'hxx':
+      return ProgrammingLanguage.cpp;
     case 'cs':
       return ProgrammingLanguage.csharp;
+    case 'fs':
+    case 'fsi':
+    case 'fsx':
+      return ProgrammingLanguage.fsharp;
+    case 'go':
+      return ProgrammingLanguage.go;
+    case 'groovy':
+    case 'gradle':
+      return ProgrammingLanguage.groovy;
     case 'html':
       return ProgrammingLanguage.html;
     case 'java':
@@ -39,11 +67,22 @@ export function determineLanguage(fileName: string): ProgrammingLanguage | undef
     case 'cjs':
     case 'mjs':
       return ProgrammingLanguage.javascript;
+    case 'kt':
+    case 'kts':
+      return ProgrammingLanguage.kotlin;
     case 'ts':
     case 'tsx':
       return ProgrammingLanguage.typescript;
+    case 'py':
+      return ProgrammingLanguage.python;
+    case 'rb':
+      return ProgrammingLanguage.ruby;
+    case 'rs':
+      return ProgrammingLanguage.rust;
     case 'scala':
       return ProgrammingLanguage.scala;
+    case 'swift':
+      return ProgrammingLanguage.swift;
     case 'php':
       return ProgrammingLanguage.php;
     case 'vue':
